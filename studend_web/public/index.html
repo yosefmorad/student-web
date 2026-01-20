@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="http://localhost:3000/register" method="post">
+        <label for="username">username</label>
+        <input id= "username" name = "fullname" type="text" required>
+
+
+        <label for="email">email</label>
+        <input type="email" id="email" name ="email" required>
+
+        <label for="age">age</label>
+        <input type="number" min="1" max=" 99" id="age" name ="age" required>
+        <br>
+
+        <label for="gender">gender</label>
+        <input type="radio" id= "male" name="gender" value="male" required>
+        <label for="male">male</label>
+
+
+        <input type="radio" id= "female" name="gender" value="female" required>
+
+        <label for="female">female</label>
+        
+        <br>
+        <label for="lp">Preferred course</label>
+        <select name="PreferredCourse" id= "lp" required>
+            <option value="Mathematics">Mathematics</option>
+            <option value="English">English</option>
+            <option value="Programming">Programming</option>
+        </select>
+        <br>
+       <label >
+        <input type="checkbox" name="approve" required>
+        Does it approve regulations?
+
+       </label>
+       <br>
+       <button type="submit">submit</button>
+</body>
+</html>     
